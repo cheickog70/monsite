@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de Photographie - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Passer au contenu principal</a>
+    
+    <nav class="main-nav">
+        <div class="logo">GaleriePhoto</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <h1>Contactez-nous</h1>
+        
+        <div class="grid-container">
+            <div class="grid-item">
+                <h2>Informations de contact</h2>
+                <p>Nous serions ravis d'échanger avec vous sur la photographie, nos œuvres ou toute collaboration potentielle.</p>
+                
+                <div class="flex-container">
+                    <div class="flex-item">
+                        <h3>Adresse</h3>
+                        <p>123 Rue de la Photographie<br>75000 Paris, France</p>
+                    </div>
+                    <div class="flex-item">
+                        <h3>Téléphone</h3>
+                        <p>+33 1 23 45 67 89</p>
+                    </div>
+                    <div class="flex-item">
+                        <h3>Email</h3>
+                        <p>contact@galeriephoto.fr</p>
+                    </div>
+                </div>
+                
+                <img src="contact.png" alt="Studio de photographie">
+            </div>
+            
+            <div class="grid-item">
+                <h2>Envoyez-nous un message</h2>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Coursera 2025. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
